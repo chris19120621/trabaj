@@ -1,0 +1,8 @@
+VOCK FIGHTERS | Sitio web
+
+Abre index.html en tu navegador. No requiere XAMPP, instalación ni conexión a internet para sus módulos.
+Para publicar: sube index.html a tu repositorio GitHub o arrastra la carpeta extraída a Netlify (sitio estático, sin comando de compilación).
+El simulador usa un plano esquemático y cobertura geométrica; no escanea redes reales.
+El cotizador usa precios editables de ejemplo, no cotizaciones de proveedores.
+La solicitud genera un TXT local: no envía mensajes, no almacena información en servidores.
+El software V7 de escritorio es independiente del sitio web. La captura incluida corresponde a la demostración del prototipo.
